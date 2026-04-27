@@ -1,0 +1,15 @@
+<Window x:Class="YwOverlay.Views.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        Topmost="False"
+        Width="150" Height="50"
+        ResizeMode="NoResize"
+        TextOptions.TextRenderingMode="Aliased"
+        TextOptions.TextFormattingMode="Display"
+        RenderOptions.EdgeMode="Aliased">
+    <StackPanel x:Name="PanelHost" Orientation="Horizontal" />
+</Window>
