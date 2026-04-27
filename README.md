@@ -4,6 +4,8 @@
 
 NVIDIA GPU の使用率と VRAM、CPU 使用率と物理メモリを、クリック透過のレイヤードウィンドウでデスクトップ上 (または最前面) に常時表示します。
 
+![preview](docs/preview.png)
+
 ## 機能
 
 - **GPU 使用率 / VRAM** (NVML 直接参照)
@@ -63,4 +65,4 @@ src/yw-overlay/
 
 ## ライセンス
 
-未定 (TBD)
+[MIT License](LICENSE)
